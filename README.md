@@ -1,10 +1,6 @@
-- 👋 Hola, soy el mismisimo.. gol o cirohub (que.. cirohub fue nombre temporal, ew.)
-- 👀 Actualmente.. podria estar, interesado en programacion o cosas asi, pero la motivacion no me ayuda tanto jjjjghj
-- 7 = Esto significa que... ni puta idea, que alguien acabe con mi sufrimiento
-- GOL OWNS YOUU!!! 🚗🚗🚗🚗🚗
-- 🛬 ¿Como puedo contactarme contigo? R= Se libre de mandarme mensaje en mi discord xd, que es... si no mal recuerdo es: golxyathon (new user)
-- 🎂 Mi Cumple Es El... 9/06 (9 De Junio) 
-- ⚡ Fun fact: estoy usando el readme por defecto de github para ponerlo en mi desc, seh, asi bien de vago soy KJASDKJDSDKJS
+Simplemente, soy.. CiroSantino, "CiroHub" fue un chiste cuando cree la cuenta, que.. ahora ya madure un poco y no pienso ver ese nombre nunca mas por ahora, pero pues.. eso, cambie como persona supongo yo (??), sientete libre de ver algunas cosas aqui si gustas, no hay nada interesante.. pero pronto habra, creo? bueno, ciro out!
+
+-16.
 
 <!---
 CiroHub/CiroHub is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
